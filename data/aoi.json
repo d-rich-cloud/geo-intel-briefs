@@ -1,0 +1,35 @@
+[
+  {
+    "id": "210e20ce",
+    "name": "Arctic shipping",
+    "keywords": [
+      "arctic",
+      "northern sea route",
+      "svalbard"
+    ],
+    "createdAt": "2026-11-04T11:59:10.208Z"
+  },
+  {
+    "id": "strait-hormuz",
+    "name": "Strait of Hormuz / tanker risk",
+    "keywords": [
+      "hormuz",
+      "tanker",
+      "red sea",
+      "houthi",
+      "bab al-mandab"
+    ],
+    "createdAt": "2026-11-04T11:58:47.895Z"
+  },
+  {
+    "id": "taiwan-strait",
+    "name": "Taiwan Strait",
+    "keywords": [
+      "taiwan",
+      "pla navy",
+      "south china sea",
+      "adiz"
+    ],
+    "createdAt": "2026-11-04T11:58:47.895Z"
+  }
+]
